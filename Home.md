@@ -55,7 +55,7 @@
 ## Vue-Router
 
 + `new Router(...)` => `createRouter(...)`
-+ 路径匹配中的*替换成/:pathMath(.\*)\*
++ 路径匹配中的*替换成/:pathMatch(.\*)\*
 
 + `addRoutes(...)`直接添加数组类型的方法移除,需要替换成`addRoute(...)`
 <br>
