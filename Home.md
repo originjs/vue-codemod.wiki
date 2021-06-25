@@ -5,10 +5,10 @@
 
 + element-ui =>element-plus
 + 如果是cli的项目
-  1. npm install @vue/cli-plugin-base@next
+  1. npm install @vue/cli-plugin-babel@next
   2. npm install @vue/cli-plugin-eslint@next
   3. npm install @vue/cli-service@next
-+ 如果包含`babel-selint`依赖
++ 如果包含`babel-eslint`依赖
   1. npm remove babel-eslint
   2. npm install @babel/core@7.12.16(可以自行切换版本，这里只是示例)
   3. 更换解析器配置 "parserOptions":{"parser":"@babel/eslint-parser"}
